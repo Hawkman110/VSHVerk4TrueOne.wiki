@@ -1,0 +1,1 @@
+Þessi síða er um hátíð sem ég bjó til, þar sem fólk kemur árlega með mutants til að berjast við hvorn annan og borða svo þá sem deija. á síðunni er hægt að skrá sinn eigin mutant inn til að berjast eða til að horfa á bardaga. Svo er líka hægt að skrá sig í át kepni þar sem fólk þarf að éta þá mutants sem bragðast sem verst.
